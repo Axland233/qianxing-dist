@@ -1,16 +1,13 @@
 {
   "schemaVersion": 1,
-  "versionCode": 16,
-  "versionName": "2.4",
-  "tag": "v2.4",
-  "publishedAt": "2026-12-29T13:10:45+08:00",
-  "apkUrl": "https://github.com/Axland233/qianxing-dist/releases/download/v2.4/qianxing-v2.4.apk",
-  "sha256": "2e7dabd68c4d3bdbc899f44027a143aa0fdb86cf498a52960c3e9c7ddc9af9a1",
+  "versionCode": 17,
+  "versionName": "2.4.1-hotfix",
+  "tag": "v2.4.1-hotfix",
+  "publishedAt": "2026-12-29T13:17:09+08:00",
+  "apkUrl": "https://github.com/Axland233/qianxing-dist/releases/download/v2.4.1-hotfix/qianxing-v2.4.1-hotfix.apk",
+  "sha256": "8d7c22af033dbc782aa46a4bdea5b1d938f0d7c64e4dd4d8e6f38eaf6dbc95e5",
   "changelog": [
-    "这是一个里程碑式的更新",
-    "新增了公交与地铁运营变更公告",
-    "优化了实时公交到站提示，去掉经常不准的预计到站时间，首页同步展示到站距离并精简地铁接驳重复指引",
-    "修复了从搜索页进入公交线路详情页后输入法无法收起、按返回键收起输入法时连带退出详情页的问题",
-    "增加了版本检查更新与更新日志弹窗功能"
+    "优化公交与地铁运营公告交互：顶部公告胶囊不再原地展开，点击可弹出底部抽屉查看全文",
+    "超长运营公告支持在抽屉内完整滚动阅读，并自动梳理标题与发布时间"
   ]
 }
