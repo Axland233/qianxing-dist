@@ -1,8 +1,52 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T02:33:35+08:00",
+  "updatedAt": "2026-12-29T12:36:05+08:00",
   "refinedBy": "Qwen/Qwen2.5-7B-Instruct",
   "notices": [
+    {
+      "id": "20261229-f1b9d9656b14",
+      "title": "3号线跨年夜延时运行调整",
+      "kind": "extension",
+      "publishDate": "2026-12-29",
+      "startDate": "2026-12-29",
+      "endDate": "2027-01-05",
+      "expiresAt": "2027-01-06",
+      "lines": [
+        "L3"
+      ],
+      "stations": [],
+      "text": "3号线从16:30起切换大小交路，小交路运行中曹司至新添，大交路为洛湾至桐木岭。",
+      "source": "山乡品乡情",
+      "sourceUrl": "https://toutiao.com/group/7724513653315142198/"
+    },
+    {
+      "id": "20261229-ead910ecf4df",
+      "title": "贵阳地铁、公交2026-2027跨年夜调整运营公告",
+      "kind": "extension",
+      "publishDate": "2026-12-29",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "expiresAt": "2027-01-02",
+      "lines": [],
+      "stations": [],
+      "text": "贵阳地铁、公交2026-2027跨年夜调整运营公告",
+      "source": "一应黔行",
+      "sourceUrl": "https://mp.weixin.qq.com/s/rIuTeNfkvhOruuGRO9BEaA"
+    },
+    {
+      "id": "20261229-6a8299f3e3f3",
+      "title": "贵阳地铁、公交2026-2027跨年夜调整运营",
+      "kind": "extension",
+      "publishDate": "2026-12-29",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "expiresAt": "2027-01-02",
+      "lines": [],
+      "stations": [],
+      "text": "贵阳市地铁、公交将通过延时运营、加密班次、储备应急运力、线路调整等多项举措，全力保障市民平安跨年、便捷出行。",
+      "source": "贵阳网",
+      "sourceUrl": "https://toutiao.com/group/7724537931855069747/"
+    },
     {
       "id": "20261228-10b1a0fb0ce7",
       "title": "贵阳地铁2026年12月31日跨年夜运营调整",
