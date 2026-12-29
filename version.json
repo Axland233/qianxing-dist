@@ -1,13 +1,16 @@
 {
   "schemaVersion": 1,
-  "versionCode": 15,
-  "versionName": "2.3.1 Alpha-hotfix",
-  "tag": "v2.3.1-Alpha-hotfix",
-  "publishedAt": "2026-12-29T12:00:39+08:00",
-  "apkUrl": "https://github.com/Axland233/qianxing-dist/releases/download/v2.3.1-Alpha-hotfix/qianxing-v2.3.1-Alpha-hotfix.apk",
-  "sha256": "0aebf4872b4a77ecda3eca024dc06eb0de573a84dbdee5b71cc9e8a3e6db6d9e",
+  "versionCode": 16,
+  "versionName": "2.4",
+  "tag": "v2.4",
+  "publishedAt": "2026-12-29T13:10:45+08:00",
+  "apkUrl": "https://github.com/Axland233/qianxing-dist/releases/download/v2.4/qianxing-v2.4.apk",
+  "sha256": "2e7dabd68c4d3bdbc899f44027a143aa0fdb86cf498a52960c3e9c7ddc9af9a1",
   "changelog": [
-    "增加了余额过低的阈值，当余额低于两元时，将会提醒弹窗充值，顺带由此修复了余额为零时打开乘车码卡死的问题",
-    "在乘车码页新增了进站提示"
+    "这是一个里程碑式的更新",
+    "新增了公交与地铁运营变更公告",
+    "优化了实时公交到站提示，去掉经常不准的预计到站时间，首页同步展示到站距离并精简地铁接驳重复指引",
+    "修复了从搜索页进入公交线路详情页后输入法无法收起、按返回键收起输入法时连带退出详情页的问题",
+    "增加了版本检查更新与更新日志弹窗功能"
   ]
 }
