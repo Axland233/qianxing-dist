@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "versionCode": 15,
+  "versionName": "2.3.1 Alpha-hotfix",
+  "tag": "v2.3.1-Alpha-hotfix",
+  "publishedAt": "2026-12-29T12:00:39+08:00",
+  "apkUrl": "https://github.com/Axland233/qianxing-dist/releases/download/v2.3.1-Alpha-hotfix/qianxing-v2.3.1-Alpha-hotfix.apk",
+  "sha256": "0aebf4872b4a77ecda3eca024dc06eb0de573a84dbdee5b71cc9e8a3e6db6d9e",
+  "changelog": [
+    "增加了余额过低的阈值，当余额低于两元时，将会提醒弹窗充值，顺带由此修复了余额为零时打开乘车码卡死的问题",
+    "在乘车码页新增了进站提示"
+  ]
+}
